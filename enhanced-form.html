@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Art & Expression - Week 2 Assignment</title>
+  <style>
+    body { font-family: 'Segoe UI', sans-serif; margin: 20px; background-color: #fdfdfd; color: #333; }
+    header, footer { text-align: center; padding: 10px; background-color: #eee; }
+    main { max-width: 900px; margin: auto; }
+    form, table, figure { margin-top: 20px; }
+    label { display: block; margin-top: 10px; font-weight: bold; }
+    input, textarea, select { width: 100%; padding: 8px; margin-top: 5px; }
+    button { margin-top: 15px; padding: 10px 20px; background-color: #333; color: white; border: none; cursor: pointer; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { border: 1px solid #ccc; padding: 10px; text-align: left; }
+    th { background-color: #f0f0f0; }
+  </style>
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header>
+    <h1>Art & Expression</h1>
+    <p>Week 2 HTML5 Showcase: Multimedia, Forms & Tables</p>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Introduction Section -->
+    <section>
+      <h2>Welcome to the Gallery</h2>
+      <article>
+        <p>This digital exhibition celebrates African creativity through visual art, sound, and storytelling. Built using semantic HTML5 elements, it offers a rich, accessible experience.</p>
+      </article>
+    </section>
+
+    <!-- Multimedia Section -->
+    <section>
+      <h2>Multimedia Experience</h2>
+
+      <!-- Video Tour -->
+      <figure>
+        <video controls width="600">
+          <source src="gallery-tour.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+        <figcaption>🎥 A guided tour of our virtual art gallery.</figcaption>
+      </figure>
+
+      <!-- Audio Guide -->
+      <figure>
+        <audio controls>
+          <source src="audio-guide.mp3" type="audio/mpeg" />
+          Your browser does not support the audio element.
+        </audio>
+        <figcaption>🎧 Listen to our curator's commentary on featured pieces.</figcaption>
+      </figure>
+    </section>
+
+    <!-- Artist Table Section -->
+    <section>
+      <h2>Featured Artists</h2>
+      <article>
+        <table>
+          <thead>
+            <tr>
+              <th>Artist</th>
+              <th>Style</th>
+              <th>Country</th>
+              <th>Signature Work</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Ibrahim Ali</td>
+              <td>Abstract</td>
+              <td>Kenya</td>
+              <td>“The Silent screams”</td>
+            </tr>
+            <tr>
+              <td>Efi</td>
+              <td>Realism</td>
+              <td>Nigeria</td>
+              <td>“Market Day”</td>
+            </tr>
+            <tr>
+              <td>Zmy</td>
+              <td>Digital Art</td>
+              <td>South Africa</td>
+              <td>“Pixel Dreams”</td>
+            </tr>
+          </tbody>
+        </table>
+      </article>
+    </section>
+
+    <!-- Form Section -->
+    <section>
+      <h2>Visitor Feedback</h2>
+      <form action="#" method="post">
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required />
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="favorite">Favorite Art Style:</label>
+        <select id="favorite" name="favorite">
+          <option value="abstract">Abstract</option>
+          <option value="realism">Realism</option>
+          <option value="surrealism">Surrealism</option>
+          <option value="digital">Digital Art</option>
+        </select>
+
+        <label for="feedback">Your Thoughts:</label>
+        <textarea id="feedback" name="feedback" rows="4" placeholder="Share your impressions..." required></textarea>
+
+        <label>Would you like to join our art community?</label>
+        <input type="radio" id="yes" name="join" value="yes" checked />
+        <label for="yes">Yes</label>
+        <input type="radio" id="no" name="join" value="no" />
+        <label for="no">No</label>
+
+        <button type="submit">Submit Feedback</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer Section -->
+  <footer>
+    <p>&copy; 2025 Art & Expression | Powered by Ibra's Art</p>
+  </footer>
+
+</body>
+</html>
